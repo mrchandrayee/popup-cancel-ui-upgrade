@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Popup Cancel UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>POPUP CANCEL UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="showcase">
+    <article class="demo basic-demo">
+      <h2>BASIC POPUP CANCEL</h2>
+      <div class="popup-card basic-card" id="basicCard">
+        <div class="basic-icon"><span>×</span></div>
+        <h3>Cancel Download?</h3>
+        <p class="basic-description">Are you sure you want to cancel your invoice download?</p>
+        <div class="basic-actions">
+          <button class="basic-back" type="button">Go Back</button>
+          <button class="basic-confirm" type="button">Yes, Cancel</button>
+        </div>
+        <div class="basic-result" aria-live="polite"></div>
+      </div>
+      <button class="download-trigger basic-trigger" type="button">▣ &nbsp;Download Invoice</button>
+    </article>
+
+    <article class="demo premium-demo">
+      <h2>PREMIUM POPUP CANCEL</h2>
+      <div class="popup-card premium-card" id="premiumCard">
+        <div class="premium-decoration"></div>
+        <div class="premium-icon">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M17 7h22l12 12v23H17z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/>
+            <path d="M39 7v13h12M24 29h18M24 36h18" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="47" cy="47" r="11" fill="#ef435b" stroke="#fff" stroke-width="2"/>
+            <path d="m43 43 8 8m0-8-8 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>Cancel Invoice Download?</h3>
+        <p class="premium-description">Your invoice hasn’t been downloaded yet. Do you want to stop this action?</p>
+        <div class="premium-notice"><span class="info-icon">i</span><span>You can download it again anytime.</span></div>
+        <div class="premium-actions">
+          <button class="premium-back" type="button">Cancel Download</button>
+          <button class="premium-confirm" type="button">Continue Download <span>→</span></button>
+        </div>
+        <div class="premium-result" aria-live="polite"></div>
+      </div>
+      <button class="download-trigger premium-trigger" type="button">▣ &nbsp;Download Invoice</button>
+    </article>
+  </section>
+
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+
+  <section class="code-panels" aria-label="Code snippets visible in the video">
+    <div class="code-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+      <pre><code>&lt;div class="popup-card premium-card"&gt;
+  &lt;div class="premium-icon"&gt;
+    &lt;i class="fa-regular fa-file-lines"&gt;&lt;/i&gt;
+    &lt;span class="icon-cross"&gt;
+      &lt;i class="fa-solid fa-xmark"&gt;&lt;/i&gt;
+    &lt;/span&gt;
+  &lt;/div&gt;
+  &lt;h2&gt;Cancel Invoice Download?&lt;/h2&gt;
+  &lt;p class="premium-description"&gt;&lt;/p&gt;
+  &lt;div class="premium-notice"&gt;&lt;/div&gt;
+  &lt;div class="premium-actions"&gt;
+    &lt;button class="premium-back"&gt;
+      Cancel Download
+    &lt;/button&gt;
+    &lt;button class="premium-confirm"&gt;
+      Continue Download
+      &lt;i class="fa-solid fa-arrow-right"&gt;&lt;/i&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+      <pre><code>.premium-icon {
+  width: 136px; height: 136px;
+  background: linear-gradient(145deg, #fff1f8, #ffe8ec);
+  animation: iconFloat 4s ease-in-out infinite;
+}
+
+.premium-back {
+  border: 1px solid #ff5369;
+  color: #eb2340;
+}
+
+.premium-confirm {
+  background: linear-gradient(110deg, #ff626d, #e9163c);
+  box-shadow: 0 10px 22px rgba(238, 31, 61, 0.2);
+  transition: all 0.3s ease;
+}
+
+.premium-confirm:hover {
+  transform: translateY(-2px);
+  background-position: right center;
+  box-shadow: 0 8px 22px rgba(238, 31, 61, 0.22);
+}</code></pre>
+    </div>
+    <div class="code-panel js-panel">
+      <div class="window-bar"><i></i><i></i><i></i><span>JavaScript</span></div>
+      <pre><code>document.querySelector(".premium-trigger").onclick = () =&gt;
+  premium.classList.add("popup-open");</code></pre>
+    </div>
+  </section>
+</main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body>
+</html>
